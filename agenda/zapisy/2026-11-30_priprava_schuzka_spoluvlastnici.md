@@ -32,12 +32,24 @@ Připravila jsem nové nájemní smlouvy s účinností od **1. 1. 2027**, kter�
 ## 2. Byt č. 367/9 – stav, možnosti a můj postoj
 
 - **Současný stav:** Byt (83,83 m²) je prázdný přes **5 let**, elektroinstalace je dle revize nezpůsobilá provozu. Prázdný byt stojí na stálých poplatcích (plyn, elektřina, FO a správa) **cca 20 000 Kč ročně** (za 5 let ~100 tis. Kč zbytečně z našich výnosů).
-- **Hodnota bytu:** Reálná tržní cena před rekonstrukcí na Letné je **10,5 až 11,5 mil. Kč** (tj. **cca 320 až 365 tis. Kč čistého na 1 podíl**).
+- **Hodnota bytu:** Reálná tržní cena celého bytu před rekonstrukcí na Letné je **10,5 až 11,5 mil. Kč** (orientačně **cca 11 000 000 Kč**).
 - **Proč nejdou ostatní cesty:**
   - *Dobrovolný prodej přes RK:* vyžaduje podpisy všech 31 spoluvlastníků (100 %), 1 menšinový spoluvlastník (p. Večeřa) ho dlouhodobě blokuje.
   - *Rekonstrukce na naše náklady:* stála by 0,8–1,2 mil. Kč (cca 25–38 tis. Kč z kapsy každého podílu), návratnost 10–14 let, navíc odpůrce peníze nedá.
   - *Odkup / směna podílu:* menšinový spoluvlastník odmítl.
-  - *Prodej podílů výkupním firmám:* jen 30–50 % ceny (ztráta cca 200 tis. Kč na každém podílu).
+  - *Prodej podílů výkupním firmám:* jen 30–50 % ceny (značná finanční ztráta a vstup spekulanta do domu).
+
+### Propočet na celý byt: Vyplatí se čekat kvůli růstu cen nemovitostí?
+*(Při dnešní tržní hodnotě celého bytu **11 000 000 Kč**, ročním růstu cen v Praze **+5 % p.a.** dle aktuálních dat Deloitte/ČSÚ a roční ztrátě prázdného bytu **−20 000 Kč/rok**):*
+
+| Scénář (celý byt č. 367/9) | Po 1 roce | Po 3 letech | Poznámka |
+| :--- | :---: | :---: | :--- |
+| **Držet prázdný byt** *(růst +5 % p.a., minus náklady 20 tis./rok)* | **~11 530 000 Kč** | **~12 674 000 Kč** | Papírová hodnota roste, ale peníze jsou zamčené a nelze s nimi nakládat bez souhlasu všech 31 lidí. |
+| **Prodat dnes** *(~10 695 000 Kč čistého)* **+ uložit konzervativně (3,5 % čistého)** | **~11 069 000 Kč** | **~11 858 000 Kč** | Peníze máte hned k dispozici s nulovým rizikem a bez poplatků za prázdný byt. |
+| **Čistý rozdíl čekání** *(oproti bezpečnému uložení)* | **+461 000 Kč** | **+816 000 Kč** | Rozdíl je jen cca 270–460 tis. Kč/rok na celý byt; navíc vybydlený byt bez rekonstrukce stárne rychleji než zrekonstruované byty. |
+| **Riziko: 1 podíl spadne do insolvence / exekuce** *(sleva −25 %)* | **~8 250 000 Kč** | **~8 250 000 Kč** | **Okamžitá ztráta cca −2 750 000 Kč na celém bytě!** *(Vymaže 5–10 let růstu cen.)* |
+
+- **Navíc časová realita žaloby:** Soudní řízení o zrušení spoluvlastnictví trvá **12–24 měsíců**. I při rozhodnutí podat žalobu dnes se byt reálně prodá až v letech 2027–2028, takže případný růst cen v nejbližších 2 letech stejně nepropásnete.
 ### Hlavní nevýhody a rizika spoluvlastnictví 31 lidí na jednom bytě:
 1. **Insolvence nebo exekuce jediného spoluvlastníka znehodnotí celý byt:** Pokud se byť jen **jeden jediný** z 31 spoluvlastníků (nebo z budoucích dědiců) dostane do insolvence či exekuce, je jeho podíl postižen a prodáván v insolvenci/dražbě. Tím se zablokuje a znehodnotí **celý byt** – běžný kupec takový byt nekoupí a cena padá dolů.
 2. **Dědické tříštění (z 31 lidí na 50–60+ dědiců):** Čím déle se čeká, tím víc podílů se rozdrobí v dědictvích. Stačí jediný nedořešený dědický spor, dědic v zahraničí nebo nezletilý dědic (kde musí každý krok schvalovat opatrovnický soud) a byt se stane na mnoho let neprodejným.
