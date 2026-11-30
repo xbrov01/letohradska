@@ -17,6 +17,7 @@
 - **Právní rámec (§ 1206 odst. 2 zákona č. 89/2012 Sb., občanský zákoník):**
   - Shromáždění je způsobilé usnášet se za přítomnosti vlastníků jednotek, kteří mají **většinu všech hlasů** (tj. více než 50 % z celkových 21 075 spoluvlastnických podílů, tedy min. 10 538 podílů).
   - K přijetí rozhodnutí se vyžaduje **souhlas většiny hlasů přítomných vlastníků jednotek**, ledaže stanovy nebo zákon vyžadují vyšší počet hlasů.
+- **Způsob hlasování na shromáždění:** Vždy hlasujeme v pořadí **1. Je někdo proti? → 2. Zdržel se někdo? → 3. Zbytek je pro.** *(Nemáme návrhovou komisi; související body hlasujeme dohromady.)*
 
 ---
 
