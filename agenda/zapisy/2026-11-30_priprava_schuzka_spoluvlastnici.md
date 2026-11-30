@@ -38,7 +38,13 @@ Připravila jsem nové nájemní smlouvy s účinností od **1. 1. 2027**, kter�
   - *Rekonstrukce na naše náklady:* stála by 0,8–1,2 mil. Kč (cca 25–38 tis. Kč z kapsy každého podílu), návratnost 10–14 let, navíc odpůrce peníze nedá.
   - *Odkup / směna podílu:* menšinový spoluvlastník odmítl.
   - *Prodej podílů výkupním firmám:* jen 30–50 % ceny (ztráta cca 200 tis. Kč na každém podílu).
-- **Hrozba do budoucna:** Čím déle se čeká, tím víc se podíly rozdrobí v dědictvích (z dnešních 31 lidí na 50–60 dědiců) a byt se stane neprodejným.
+### Hlavní nevýhody a rizika spoluvlastnictví 31 lidí na jednom bytě:
+1. **Insolvence nebo exekuce jediného spoluvlastníka znehodnotí celý byt:** Pokud se byť jen **jeden jediný** z 31 spoluvlastníků (nebo z budoucích dědiců) dostane do insolvence či exekuce, je jeho podíl postižen a prodáván v insolvenci/dražbě. Tím se zablokuje a znehodnotí **celý byt** – běžný kupec takový byt nekoupí a cena padá dolů.
+2. **Dědické tříštění (z 31 lidí na 50–60+ dědiců):** Čím déle se čeká, tím víc podílů se rozdrobí v dědictvích. Stačí jediný nedořešený dědický spor, dědic v zahraničí nebo nezletilý dědic (kde musí každý krok schvalovat opatrovnický soud) a byt se stane na mnoho let neprodejným.
+3. **Právo veta jediného člověka:** K dobrovolnému prodeji celého bytu je nutný podpis všech 31 spoluvlastníků (100 %). Jediný blokující spoluvlastník tak drží v šachu majetek za ~11 mil. Kč všem ostatním 30 lidem.
+4. **Nemožnost rekonstrukce a odpovědnost za technický stav:** Desítky lidí se nikdy neshodnou na složení ~1 mil. Kč na rekonstrukci a nikdo nechce (a ani nemůže) nést odpovědnost za rizika prázdného bytu se starými rozvody (havárie vody, požární/revizní riziko elektroinstalace).
+5. **Volný vstup spekulantů (zrušené předkupní právo):** Od roku 2020 neexistuje zákonné předkupní právo spoluvlastníků – kdokoliv může kdykoliv prodat svůj podíl výkupní firmě (sice se ztrátou pro sebe, ale do bytu pak vstoupí dravý investor).
+6. **Průběžná finanční ztráta:** Prázdný byt jen stojí peníze (~20 tis. Kč ročně), které se zbytečně ukrajují z výnosů ostatních pronajímaných jednotek.
 
 ### Přehled kvór: Kolik hlasů (podílů) je potřeba pro rozhodování o bytě č. 367/9?
 
