@@ -1,0 +1,48 @@
+# Příprava na případnou schůzku o bytech ve spoluvlastnictví
+
+- **Termín:** pondělí **30. 11. 2026** *(případně po skončení 15. shromáždění SVJ)*
+- **Účastníci:** Podíloví spoluvlastníci jednotek č. **367/1, 367/2, 367/3, 367/9, 367/101 a 367/102** (31 zapsaných osob na LV 11224)
+
+> [!IMPORTANT]
+> **Úvodní vymezení (povinné oddělení od SVJ a rozsah plné moci):**
+> 1. **Toto není jednání SVJ** – SVJ žádné byty nevlastní. Jednáme jako soukromí podíloví spoluvlastníci svých jednotek.
+> 2. **Pronajímané jednotky (1, 2, 3, 101, 102):** Spravuji je na základě vašich plných mocí.
+> 3. **Byt č. 367/9 – NEMÁM plnou moc (a mít ji nechci):** K tomuto bytu jsem si **záměrně nenechala dát plnou moc, protože za něj nechci nést odpovědnost**. Vystupuji zde pouze jako jeden ze 31 spoluvlastníků, stejně jako vy.
+
+---
+
+## 1. Pronajímané jednotky (1, 2, 3, 101, 102) – nové smlouvy od 1. 1. 2027
+
+Připravila jsem nové nájemní smlouvy s účinností od **1. 1. 2027**, které narovnávají dlouhodobě nízké nájmy a zpřísňují podmínky (inflační doložka, bezhotovostní platby, přepis energií, zákaz skladování na dvoře a společných chodbách):
+
+| Jednotka | Nájemce | Stávající nájem | Nově od 1. 1. 2027 | Rozdíl / měs. | Hlavní změny ve smlouvě |
+| :--- | :--- | :---: | :---: | :---: | :--- |
+| **367/101** *(ateliér)* | **DDAANN s.r.o.** | 10 000 Kč | **13 000 Kč** | **+3 000 Kč** | Doba neurčitá, výpověď 6 měs., inflační doložka |
+| **367/1** *(byt)* | **Ivo Boschofsky** | 10 000 Kč | **12 000 Kč** | **+2 000 Kč** | 1 rok s aut. prolongací (výhrada neplnění), přepis PRE do 31. 1. 2027, pouze bezhotovostně, zákaz odkládání věcí na dvoře |
+| **367/3** *(byt)* | **Tetsu Onari** | 5 700 Kč | **8 000 Kč** | **+2 300 Kč** | 1 rok s aut. prolongací (výhrada neplnění), inflační doložka (první zvýšení od r. 2014) |
+| **367/2** *(byt)* | **Kopecký** | 6 180 Kč | **6 180 Kč** | 0 Kč | Smlouva z r. 2024, má inflační doložku |
+| **367/102** *(nebyt)* | **Kopecký** | 10 000 Kč | **10 000 Kč** | 0 Kč | Smlouva z r. 2024, má inflační doložku |
+| **CELKEM** | | **41 880 Kč** | **49 180 Kč** | **+7 300 Kč/měs.** | **+87 600 Kč ročně do výnosů navíc** |
+
+- **Kompenzace DDAANN v roce 2026:** Vzhledem k havárii ležatého potrubí a vytopení ateliéru (rozsáhlé bourání podlahy, odstavení vody, vysoušení) byl firmě DDAANN jednorázově odpuštěn **1 měsíční nájem (10 000 Kč)**, čímž jsme předešli sporu o slevu z nájmu a náhradu škody (§ 2208 a § 2308 OZ).
+- **Připomínka k daním pro důchodce:** Pokud má důchodce jen starobní důchod a jeho roční podíl z pronájmu nepřesáhne **50 000 Kč/rok** (náš výnos je cca 10–18 tis. Kč/rok), **nemusí podávat daňové přiznání** (§ 38g odst. 1 zákona o daních z příjmů).
+
+---
+
+## 2. Byt č. 367/9 – stav, možnosti a můj postoj
+
+- **Současný stav:** Byt (83,83 m²) je prázdný přes **5 let**, elektroinstalace je dle revize nezpůsobilá provozu. Prázdný byt stojí na stálých poplatcích (plyn, elektřina, FO a správa) **cca 20 000 Kč ročně** (za 5 let ~100 tis. Kč zbytečně z našich výnosů).
+- **Hodnota bytu:** Reálná tržní cena před rekonstrukcí na Letné je **10,5 až 11,5 mil. Kč** (tj. **cca 320 až 365 tis. Kč čistého na 1 podíl**).
+- **Proč nejdou ostatní cesty:**
+  - *Dobrovolný prodej přes RK:* vyžaduje podpisy všech 31 spoluvlastníků (100 %), 1 menšinový spoluvlastník (p. Večeřa) ho dlouhodobě blokuje.
+  - *Rekonstrukce na naše náklady:* stála by 0,8–1,2 mil. Kč (cca 25–38 tis. Kč z kapsy každého podílu), návratnost 10–14 let, navíc odpůrce peníze nedá.
+  - *Odkup / směna podílu:* menšinový spoluvlastník odmítl.
+  - *Prodej podílů výkupním firmám:* jen 30–50 % ceny (ztráta cca 200 tis. Kč na každém podílu).
+- **Hrozba do budoucna:** Čím déle se čeká, tím víc se podíly rozdrobí v dědictvích (z dnešních 31 lidí na 50–60 dědiců) a byt se stane neprodejným.
+
+### Co je potřeba, abyste si dnes (nebo následně) rozhodli sami:
+*(K bytu č. 367/9 nemám plnou moc a nechci za něj nést odpovědnost – rozhodnutí je na vás jako spoluvlastnících:)*
+
+1. **Odpojení plynoměru (okamžitá úspora 3 600 Kč/rok):** Běžná správa (§ 1128 odst. 1 OZ) – stačí většina hlasů spoluvlastníků, aby se přestalo zbytečně platit 300 Kč měsíčně za prázdný byt.
+2. **Soudní zrušení a vypořádání spoluvlastnictví (§ 1140 a § 1147 OZ):** Jediná právní páka, jak pat prolomit (soud nařídí prodej v dražbě, nebo odpůrce po předžalobní výzvě ustoupí a podepíše dobrovolný prodej).
+   - Pokud se pro tuto cestu rozhodnete, je nutné **udělit plné moci přímo vybrané advokátní kanceláři** (nikoliv mně) a určit, kdo ze spoluvlastníků bude postup s advokátem řešit.
