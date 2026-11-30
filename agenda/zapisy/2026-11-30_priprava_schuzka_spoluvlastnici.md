@@ -55,6 +55,7 @@ Připravila jsem nové nájemní smlouvy s účinností od **1. 1. 2027**, kter�
 ### Co je potřeba, abyste si dnes (nebo následně) rozhodli sami:
 *(K bytu č. 367/9 nemám plnou moc a nechci za něj nést odpovědnost – rozhodnutí je na vás jako spoluvlastnících:)*
 
-1. **Odpojení plynoměru (okamžitá úspora 3 600 Kč/rok):** Běžná správa (§ 1128 odst. 1 OZ) – stačí většina hlasů spoluvlastníků, aby se přestalo zbytečně platit 300 Kč měsíčně za prázdný byt.
+1. **Odpojení plynoměru (okamžitá úspora 3 600 Kč/rok):** Běžná správa (§ 1128 odst. 1 a 2 OZ) – stačí nadpoloviční většina podílů (> 50 %), ale aby rozhodnutí platilo vůči všem, musí být předem vyrozuměni **všichni** spoluvlastníci (vč. p. Večeři).
+   - *Praktický postup:* Dnes se na schůzce neformálně shodnout, zítra (1. 12.) rozeslat všem 31 spoluvlastníkům krátké hlasování s lhůtou 10–14 dní (např. do 11.–14. 12. 2026) a po potvrzení nadpoloviční většiny plyn ihned v polovině prosince nebo k 1. 1. 2027 odpojit.
 2. **Soudní zrušení a vypořádání spoluvlastnictví (§ 1140 a § 1147 OZ):** Jediná právní páka, jak pat prolomit (soud nařídí prodej v dražbě, nebo odpůrce po předžalobní výzvě ustoupí a podepíše dobrovolný prodej).
    - Pokud se pro tuto cestu rozhodnete, je nutné **udělit plné moci přímo vybrané advokátní kanceláři** (nikoliv mně) a určit, kdo ze spoluvlastníků bude postup s advokátem řešit.
