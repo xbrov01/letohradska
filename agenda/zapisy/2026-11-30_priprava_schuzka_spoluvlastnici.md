@@ -40,6 +40,18 @@ Připravila jsem nové nájemní smlouvy s účinností od **1. 1. 2027**, kter�
   - *Prodej podílů výkupním firmám:* jen 30–50 % ceny (ztráta cca 200 tis. Kč na každém podílu).
 - **Hrozba do budoucna:** Čím déle se čeká, tím víc se podíly rozdrobí v dědictvích (z dnešních 31 lidí na 50–60 dědiců) a byt se stane neprodejným.
 
+### Přehled kvór: Kolik hlasů (podílů) je potřeba pro rozhodování o bytě č. 367/9?
+
+> **Pozor (§ 1126 odst. 2 OZ):** V podílovém spoluvlastnictví se hlasy nepočítají „na hlavy“, ale **podle velikosti spoluvlastnických podílů** (celkem 18 393 podílů rozdělených mezi 23 kmenových podílů / 31 fyzických osob).
+
+| Typ rozhodnutí / změny | Zákonné ustanovení | Potřebná většina (dle podílů) | Orientačně v našich lidech / podílech | Důležitá podmínka |
+| :--- | :--- | :--- | :--- | :--- |
+| **Běžná správa** *(např. **odpojení plynoměru**, běžná údržba)* | **§ 1128 odst. 1 OZ** | **Nadpoloviční většina všech** *(> 50 %, min. 9 197 z 18 393)* | **cca 12 kmenových podílů** *(cca 16 osob)* | **Všichni** spoluvlastníci (vč. p. Večeři) musí být o potřebě rozhodnout **předem vyrozuměni** (§ 1128 odst. 2 OZ)! |
+| **Významná záležitost** *(např. **celková rekonstrukce**, změna účelu, úvěr)* | **§ 1129 odst. 1 OZ** | **Dvoutřetinová většina všech** *(≥ 66,7 %, min. 12 262 z 18 393)* | **cca 16 kmenových podílů** *(cca 21 osob)* | Přehlasovaný spoluvlastník se může do 30 dnů obrátit na soud. |
+| **Zatížení bytu / omezení > 10 let** *(věcné břemeno, dlouhý nájem)* | **§ 1132 OZ** | **100 % všech** *(18 393 z 18 393)* | **Všech 23 podílů / 31 osob** | Nelze nikoho přehlasovat. |
+| **Dobrovolný prodej celého bytu** | **§ 1115 a násl. OZ** | **100 % všech** *(podpis všech na kupní smlouvě)* | **Všech 23 podílů / 31 osob** | Bez podpisu p. Večeři katastr vklad zamítne. |
+| **Žaloba na zrušení spoluvlastnictví** *(prodej soudem)* | **§ 1140 OZ** | **Stačí i 1 spoluvlastník** *(ideálně skupina)* | **1 až 30 osob** | Každý má právo ze spoluvlastnictví vystoupit. |
+
 ### Co je potřeba, abyste si dnes (nebo následně) rozhodli sami:
 *(K bytu č. 367/9 nemám plnou moc a nechci za něj nést odpovědnost – rozhodnutí je na vás jako spoluvlastnících:)*
 
