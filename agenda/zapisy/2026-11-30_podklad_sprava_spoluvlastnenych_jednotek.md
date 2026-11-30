@@ -22,8 +22,8 @@ V zájmu narovnání dlouhodobě podtržních cen a zjednodušení správy přis
 | **367/101** | 65,0 m² (ateliér) | **DDAANN s.r.o.** | 10 000 Kč | **13 000 Kč** | **+3 000 Kč** | Doba neurčitá, výpověď 6 měs. dle § 2312 OZ, sjednána inflační doložka |
 | **367/1** | 71,5 m² (byt) | **Ivo Boschofsky** | 10 000 Kč | **12 000 Kč** | **+2 000 Kč** | Doba určitá 1 rok s aut. prolongací (§ 2285 OZ), výhrada neplnění, inflační doložka, bezhotovostní platba, elektřina PRE převedena na nájemce |
 | **367/3** | 50,4 m² (byt) | **Tetsu Onari** | 5 700 Kč | **8 000 Kč** | **+2 300 Kč** | Doba určitá 1 rok s aut. prolongací, výhrada neplnění, inflační doložka (první valorizace od roku 2014) |
-| **367/2** | Byt | **Kopecký** | 6 180 Kč | **6 180 Kč** | 0 Kč | Smlouva z 10/2024 na dobu neurčitou, sjednána inflační doložka |
-| **367/102** | Nebytový prostor | **Kopecký** | 10 000 Kč | **10 000 Kč** | 0 Kč | Smlouva z 10/2024 na dobu neurčitou, sjednána inflační doložka |
+| **367/2** | Byt | **Kopecký** | 6 180 Kč | **6 180 Kč** | 0 Kč | Smlouva z 10/2024 na dobu neurčitou; inflační doložka podmíněna inflací nad 5 % (v r. 2024 2,4 %, v r. 2025 2,5 % → nelze uplatnit) |
+| **367/102** | Nebytový prostor | **Kopecký** | 10 000 Kč | **10 000 Kč** | 0 Kč | Smlouva z 10/2024 na dobu neurčitou; inflační doložka podmíněna inflací nad 5 % (v r. 2024 2,4 %, v r. 2025 2,5 % → nelze uplatnit) |
 | **CELKEM MĚSÍČNĚ** | | | **41 880 Kč** | **49 180 Kč** | **+7 300 Kč/měs.** | **Navýšení celkových ročních výnosů o 87 600 Kč!** |
 
 ---

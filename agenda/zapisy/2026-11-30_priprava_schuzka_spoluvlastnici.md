@@ -20,8 +20,8 @@ Připravila jsem nové nájemní smlouvy s účinností od **1. 1. 2027**, kter�
 | **367/101** *(ateliér)* | **DDAANN s.r.o.** | 10 000 Kč | **13 000 Kč** | **+3 000 Kč** | Doba neurčitá, výpověď 6 měs., inflační doložka |
 | **367/1** *(byt)* | **Ivo Boschofsky** | 10 000 Kč | **12 000 Kč** | **+2 000 Kč** | 1 rok s aut. prolongací (výhrada neplnění), přepis PRE do 31. 1. 2027, pouze bezhotovostně, zákaz odkládání věcí na dvoře |
 | **367/3** *(byt)* | **Tetsu Onari** | 5 700 Kč | **8 000 Kč** | **+2 300 Kč** | 1 rok s aut. prolongací (výhrada neplnění), inflační doložka (první zvýšení od r. 2014) |
-| **367/2** *(byt)* | **Kopecký** | 6 180 Kč | **6 180 Kč** | 0 Kč | Smlouva z r. 2024, má inflační doložku |
-| **367/102** *(nebyt)* | **Kopecký** | 10 000 Kč | **10 000 Kč** | 0 Kč | Smlouva z r. 2024, má inflační doložku |
+| **367/2** *(byt)* | **Kopecký** | 6 180 Kč | **6 180 Kč** | 0 Kč | Smlouva z r. 2024; inflační doložka je podmíněna inflací nad **5 %** (v r. 2024 jen 2,4 %, v r. 2025 jen 2,5 % → nelze uplatnit) |
+| **367/102** *(nebyt)* | **Kopecký** | 10 000 Kč | **10 000 Kč** | 0 Kč | Smlouva z r. 2024; inflační doložka je podmíněna inflací nad **5 %** (v r. 2024 jen 2,4 %, v r. 2025 jen 2,5 % → nelze uplatnit) |
 | **CELKEM** | | **41 880 Kč** | **49 180 Kč** | **+7 300 Kč/měs.** | **+87 600 Kč ročně do výnosů navíc** |
 
 - **Kompenzace DDAANN v roce 2026:** Vzhledem k havárii ležatého potrubí a vytopení ateliéru (rozsáhlé bourání podlahy, odstavení vody, vysoušení) byl firmě DDAANN jednorázově odpuštěn **1 měsíční nájem (10 000 Kč)**, čímž jsme předešli sporu o slevu z nájmu a náhradu škody (§ 2208 a § 2308 OZ).
