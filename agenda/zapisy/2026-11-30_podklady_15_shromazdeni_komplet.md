@@ -154,13 +154,13 @@ Program dle pozvánky ze dne 2. 11. 2026:
 | **36 Kč/m²** | +5 Kč | ~79 029 Kč/měs. | **~948 351 Kč/rok** | **+131 715 Kč/rok** |
 | **40 Kč/m²** *(návrh výboru)* | **+9 Kč** | ~87 810 Kč/měs. | **~1 053 724 Kč/rok** | **+237 088 Kč/rok** |
 
-**Orientační dopad na měsíční platbu podle velikosti bytu:**
+**Orientační dopad na měsíční platbu podle velikosti bytu (reálné plochy v domě):**
 
-| Podlahová plocha bytu | Stávající (31 Kč/m²) | +1 Kč/m² (32 Kč) | +4 Kč/m² (35 Kč) | +9 Kč/m² (návrh 40 Kč) |
+| Započítaná plocha (byt / vč. podílu) | Stávající (31 Kč/m²) | +1 Kč/m² (32 Kč) | +4 Kč/m² (35 Kč) | +9 Kč/m² (návrh 40 Kč) |
 | :--- | :---: | :---: | :---: | :---: |
-| **Menší byt (cca 35 m²)** | 1 085 Kč | +35 Kč *(1 120 Kč)* | +140 Kč *(1 225 Kč)* | **+315 Kč** *(1 400 Kč)* |
-| **Střední byt (cca 55 m²)** | 1 705 Kč | +55 Kč *(1 760 Kč)* | +220 Kč *(1 925 Kč)* | **+495 Kč** *(2 200 Kč)* |
-| **Větší byt (cca 75 m²)** | 2 325 Kč | +75 Kč *(2 400 Kč)* | +300 Kč *(2 625 Kč)* | **+675 Kč** *(3 000 Kč)* |
+| **Byt cca 75 m²** *(bez podílu)* | 2 325 Kč | +75 Kč *(2 400 Kč)* | +300 Kč *(2 625 Kč)* | **+675 Kč** *(3 000 Kč)* |
+| **Byt cca 80 m² + podíl (~95 m²)** | 2 945 Kč | +95 Kč *(3 040 Kč)* | +380 Kč *(3 325 Kč)* | **+855 Kč** *(3 800 Kč)* |
+| **Byt cca 84 m² + podíl (~100 m²)** | 3 100 Kč | +100 Kč *(3 200 Kč)* | +400 Kč *(3 500 Kč)* | **+900 Kč** *(4 000 Kč)* |
 
 ### 7.2 Příspěvek na správu domu a zálohy na služby na rok 2027
 

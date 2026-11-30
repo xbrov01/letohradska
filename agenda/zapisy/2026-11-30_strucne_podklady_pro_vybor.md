@@ -26,7 +26,7 @@ posílám stručný přehled **klíčových věcných bodů** na nadcházející
 **Proč je nutné fond oprav zvýšit:**
 1. **31 Kč/m² platíme už od 1. 2. 2013 (téměř 14 let!):** Za tu dobu byla kumulativní inflace dle ČSÚ téměř **+60 %** (reálná hodnota 31 Kč klesla na cca 19,40 Kč). Pouhé dorovnání inflace z r. 2013 by dnes bylo **49,50 Kč/m²** (i jen od r. 2022 by to bylo 41,50 Kč/m²).
 2. **Tímto tempem na nic nenašetříme:** Z ročního výběru 816 tis. Kč spolyká běžný provoz fondu oprav (pojištění, revize, výtah, drobné opravy a havárie) **140–350 tis. Kč ročně**. Čistý přírůstek je tak jen cca 460–670 tis. Kč/rok, což na rekonstrukci dvorní fasády (odhad 2,5–3 mil. Kč) ani další opravy nestačí a bez navýšení bychom museli brát úvěr nebo mimořádně doplácet.
-3. **Přehled po 1 Kč (pro diskusi s vlastníky):** Každá **+1 Kč/m²** přinese do fondu oprav **+26 343 Kč/rok** (+2 195 Kč/měs. za celý dům). Navrhovaných +9 Kč/m² (na 40 Kč) přinese **+237 088 Kč/rok** navíc *(pro byt 35 m² je to +315 Kč/měs., pro byt 55 m² +495 Kč/měs., pro byt 75 m² +675 Kč/měs.)*.
+3. **Přehled po 1 Kč (pro diskusi s vlastníky):** Každá **+1 Kč/m²** přinese do fondu oprav **+26 343 Kč/rok** (+2 195 Kč/měs. za celý dům). Navrhovaných +9 Kč/m² (na 40 Kč) přinese **+237 088 Kč/rok** navíc *(pro byt 75 m² bez podílu je to +675 Kč/měs., pro byt 80 m² vč. podílu ~95 m² je to +855 Kč/měs., pro byt 84 m² vč. podílu ~100 m² je to +900 Kč/měs.)*.
 
 ---
 
