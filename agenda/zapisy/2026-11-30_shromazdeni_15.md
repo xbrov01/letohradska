@@ -8,7 +8,7 @@
 
 ### 1. Zahájení a kontrola usnášeníschopnosti
 Shromáždění zahájila předsedkyně výboru Veronika Brožová. Konstatovala, že shromáždění bylo řádně svoláno a že je usnášeníschopné. Byla provedena kontrola plných mocí.  
-Při zahájení jednání bylo přítomno **[__]** spoluvlastníků, tj. **[____]** spoluvlastnických podílů.
+Při zahájení jednání bylo přítomno **27** spoluvlastníků (jednotek), tj. **20 384** spoluvlastnických podílů (92,60 % z celkových 22 012 podílů; neúčastnili se pouze p. Sebera a p. Ouředníček).
 
 ### 2. Volba předsedajícího, skrutátorů, zapisovatele a ověřovatelů zápisu
 V bodu 2) programu byl předložen návrh na volbu předsedajícího, skrutátorů, zapisovatele a ověřovatelů zápisu:
@@ -18,17 +18,17 @@ V bodu 2) programu byl předložen návrh na volbu předsedajícího, skrutátor
 - **Ověřovatelé zápisu:** Ivana Rumlerová, Milan Trefný
 
 **Výsledek hlasování:**
-- pro: **[__]** hlasů (tj. **[____]** spoluvlastnických podílů)
-- proti: **[__]** hlasů (tj. **[__]** spoluvlastnických podílů)
-- zdržel se: **[__]** hlasů (tj. **[__]** spoluvlastnických podílů)
+- pro: **27** hlasů (tj. **20 384** spoluvlastnických podílů)
+- proti: **0** hlasů (tj. **0** spoluvlastnických podílů)
+- zdržel se: **0** hlasů (tj. **0** spoluvlastnických podílů)
 
 ### 3. Schválení programu jednání
 V bodu 3) shromáždění schválilo obsah programu jednání 15. shromáždění.
 
 **Výsledek hlasování:**
-- pro: **[__]** hlasů (tj. **[____]** spoluvlastnických podílů)
-- proti: **[__]** hlasů (tj. **[__]** spoluvlastnických podílů)
-- zdržel se: **[__]** hlasů (tj. **[__]** spoluvlastnických podílů)
+- pro: **27** hlasů (tj. **20 384** spoluvlastnických podílů)
+- proti: **0** hlasů (tj. **0** spoluvlastnických podílů)
+- zdržel se: **0** hlasů (tj. **0** spoluvlastnických podílů)
 
 ### 4. Zpráva kontrolní komise o činnosti a hospodaření
 V bodu 4) programu shromáždění paní Ivana Rumlerová přednesla zprávu kontrolní komise, která je součástí tohoto zápisu. Shromáždění ji vzalo na vědomí.
@@ -45,9 +45,9 @@ V bodu 5) programu předsedkyně výboru Veronika Brožová informovala shromá�
 V bodu 6) programu shromáždění schválilo účetní závěrku SVJ za rok 2025 a zprávu o hospodaření za rok 2025.
 
 **Výsledek hlasování:**
-- pro: **[__]** hlasů (tj. **[____]** spoluvlastnických podílů)
-- proti: **[__]** hlasů (tj. **[__]** spoluvlastnických podílů)
-- zdržel se: **[__]** hlasů (tj. **[__]** spoluvlastnických podílů)
+- pro: **27** hlasů (tj. **20 384** spoluvlastnických podílů)
+- proti: **0** hlasů (tj. **0** spoluvlastnických podílů)
+- zdržel se: **0** hlasů (tj. **0** spoluvlastnických podílů)
 
 ### 7. Schválení výše příspěvků do fondu oprav, na správu domu a záloh na služby na rok 2027
 V bodu 7) programu shromáždění hlasovalo o úpravě příspěvků do fondu oprav a na správu domu od 1. 1. 2027 a o zálohách na služby pro rok 2027:
@@ -56,17 +56,17 @@ V bodu 7) programu shromáždění hlasovalo o úpravě příspěvků do fondu o
 - **Zálohy na služby:** zůstávají ve stávající výši jako v roce 2026 (s individuální úpravou u jednotek s nedoplatkem či změnou počtu osob).
 
 **Výsledek hlasování:**
-- pro: **[__]** hlasů (tj. **[____]** spoluvlastnických podílů)
-- proti: **[__]** hlasů (tj. **[__]** spoluvlastnických podílů)
-- zdržel se: **[__]** hlasů (tj. **[__]** spoluvlastnických podílů)
+- pro: **25** hlasů (tj. **18 901** spoluvlastnických podílů)
+- proti: **0** hlasů (tj. **0** spoluvlastnických podílů)
+- zdržel se: **2** hlasy (tj. **1 483** spoluvlastnických podílů – p. Večeřa a byt č. 367/101 se zdrželi u bodu zálohy na správu)
 
 ### 8. Plán oprav a investic na rok 2027 (včetně schválení zadání projektu rekonstrukce dvorní fasády)
 V bodu 8) programu shromáždění schválilo plán oprav a revizí pro rok 2027 a schválilo zadání zpracování projektové dokumentace na rekonstrukci jižní (dvorní) fasády společnosti **PORSENNA STAVEBNÍ s.r.o.** (Ing. Daniel Machander) za cenu **65 000,- Kč bez DPH** s termínem zhotovení do 3 měsíců, **včetně požadavku na vyřízení stavebního povolení a koordinaci s příslušnými úřady** (památková péče, stavební úřad, HZS aj.).
 
 **Výsledek hlasování:**
-- pro: **[__]** hlasů (tj. **[____]** spoluvlastnických podílů)
-- proti: **[__]** hlasů (tj. **[__]** spoluvlastnických podílů)
-- zdržel se: **[__]** hlasů (tj. **[__]** spoluvlastnických podílů)
+- pro: **27** hlasů (tj. **20 384** spoluvlastnických podílů)
+- proti: **0** hlasů (tj. **0** spoluvlastnických podílů)
+- zdržel se: **0** hlasů (tj. **0** spoluvlastnických podílů)
 
 ### 9. Schválení odměn voleným orgánům SVJ za rok 2025
 V bodu 9) programu shromáždění schválilo výši odměn volených orgánů za rok 2025:
@@ -76,9 +76,9 @@ V bodu 9) programu shromáždění schválilo výši odměn volených orgánů z
 - pí Holubová Mikolášová **1 000,- Kč**
 
 **Výsledek hlasování:**
-- pro: **[__]** hlasů (tj. **[____]** spoluvlastnických podílů)
-- proti: **[__]** hlasů (tj. **[__]** spoluvlastnických podílů)
-- zdržel se: **[__]** hlasů (tj. **[__]** spoluvlastnických podílů)
+- pro: **27** hlasů (tj. **20 384** spoluvlastnických podílů)
+- proti: **0** hlasů (tj. **0** spoluvlastnických podílů)
+- zdržel se: **0** hlasů (tj. **0** spoluvlastnických podílů)
 
 ### 10. Různé a diskuse
 V bodu 10) programu Různé:
