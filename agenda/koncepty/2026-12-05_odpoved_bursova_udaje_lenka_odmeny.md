@@ -17,7 +17,7 @@ zasílám kompletní údaje o paní Ing. arch. Lence Holubové Mikolášové pro
 - **Rodné číslo:** 765330/0391
 - **Místo a okres narození:** Praha
 - **Zdravotní pojišťovna:** 111 (VZP ČR)
-- **Trvalé bydliště:** Letohradská 728/8, Holešovice, 170 00 Praha 7
+- **Trvalé bydliště:** Letohradská 367/5, Holešovice, 170 00 Praha 7
 
 Děkuji a přeji pěkný den.
 
