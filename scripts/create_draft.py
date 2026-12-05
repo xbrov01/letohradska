@@ -4,11 +4,14 @@ Vytvoření konceptu emailu přímo ve složce Koncepty na Gmailu (přes IMAP)
 a provázání odpovědi na existující vlákno konverzace (In-Reply-To, References).
 """
 import os
+import re
 import sys
 import ssl
+import html
 import time
 import imaplib
 import email
+from pathlib import Path
 from email.message import EmailMessage
 from email.header import decode_header
 from email.utils import make_msgid, formatdate
@@ -66,7 +69,97 @@ def find_last_message(mail, search_query):
             continue
     return None
 
-def create_gmail_draft(to_email, subject, body_text, reply_to_query=None):
+def _format_inline_html(text: str) -> str:
+    escaped = html.escape(text)
+    escaped = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", escaped)
+    escaped = re.sub(r"\*(.+?)\*", r"<em>\1</em>", escaped)
+    return escaped
+
+
+def md_to_html(md_text: str) -> str:
+    """Převede jednoduchý Markdown na čisté HTML se standardním bezpatkovým písmem."""
+    lines = md_text.splitlines()
+    parts = []
+    in_ul = False
+    in_ol = False
+    para_lines = []
+
+    def flush_para():
+        nonlocal para_lines
+        if para_lines:
+            joined = "<br>\n".join(_format_inline_html(l) for l in para_lines)
+            parts.append(f"<p style=\"margin: 0 0 10px 0;\">{joined}</p>")
+            para_lines = []
+
+    def close_lists():
+        nonlocal in_ul, in_ol
+        if in_ul:
+            parts.append("</ul>")
+            in_ul = False
+        if in_ol:
+            parts.append("</ol>")
+            in_ol = False
+
+    for raw_line in lines:
+        line = raw_line.rstrip()
+        stripped = line.strip()
+
+        if not stripped:
+            flush_para()
+            close_lists()
+            continue
+
+        if stripped.startswith("### "):
+            flush_para()
+            close_lists()
+            parts.append(f"<h3 style=\"margin: 14px 0 6px 0; font-size: 15px;\">{_format_inline_html(stripped[4:])}</h3>")
+            continue
+        if stripped.startswith("## "):
+            flush_para()
+            close_lists()
+            parts.append(f"<h2 style=\"margin: 16px 0 8px 0; font-size: 16px;\">{_format_inline_html(stripped[3:])}</h2>")
+            continue
+
+        ul_match = re.match(r"^(\s*)[-*]\s+(.+)$", line)
+        if ul_match:
+            flush_para()
+            if in_ol:
+                parts.append("</ol>")
+                in_ol = False
+            if not in_ul:
+                parts.append("<ul style=\"margin: 0 0 10px 0; padding-left: 22px;\">")
+                in_ul = True
+            parts.append(f"<li style=\"margin-bottom: 4px;\">{_format_inline_html(ul_match.group(2))}</li>")
+            continue
+
+        ol_match = re.match(r"^(\s*)\d+\.\s+(.+)$", line)
+        if ol_match:
+            flush_para()
+            if in_ul:
+                parts.append("</ul>")
+                in_ul = False
+            if not in_ol:
+                parts.append("<ol style=\"margin: 0 0 10px 0; padding-left: 22px;\">")
+                in_ol = True
+            parts.append(f"<li style=\"margin-bottom: 4px;\">{_format_inline_html(ol_match.group(2))}</li>")
+            continue
+
+        close_lists()
+        para_lines.append(stripped)
+
+    flush_para()
+    close_lists()
+
+    body = "\n".join(parts)
+    return (
+        "<!DOCTYPE html><html><body style=\"font-family: Arial, Helvetica, sans-serif; "
+        "font-size: 14px; line-height: 1.5; color: #222222;\">\n"
+        f"{body}\n"
+        "</body></html>"
+    )
+
+
+def create_gmail_draft(to_email, subject, body_text, reply_to_query=None, attachments=None):
     env = load_env()
     user = env.get("GMAIL_USER")
     pwd = env.get("GMAIL_APP_PASSWORD")
@@ -127,7 +220,23 @@ def create_gmail_draft(to_email, subject, body_text, reply_to_query=None):
                     subject = subj_str
 
         msg['Subject'] = subject
-        msg.set_content(body_text)
+        plain_fallback = re.sub(r"\*\*(.+?)\*\*", r"\1", body_text)
+        plain_fallback = re.sub(r"\*(.+?)\*", r"\1", plain_fallback)
+        msg.set_content(plain_fallback, charset="utf-8")
+        msg.add_alternative(md_to_html(body_text), subtype="html", charset="utf-8")
+
+        if attachments:
+            for att in attachments:
+                att_path = Path(att)
+                if att_path.exists():
+                    subtype = "pdf" if att_path.suffix.lower() == ".pdf" else "octet-stream"
+                    maintype = "application"
+                    msg.add_attachment(
+                        att_path.read_bytes(),
+                        maintype=maintype,
+                        subtype=subtype,
+                        filename=att_path.name,
+                    )
 
         raw_bytes = msg.as_bytes()
         # IMAP APPEND flags: \Draft
