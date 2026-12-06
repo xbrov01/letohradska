@@ -1,11 +1,13 @@
 # Koncepty hromadné individuální rozesílky – Výpočtové listy od 1. 1. 2027
 
-- **Komu:** Každému vlastníkovi / spoluvlastníkovi individuálně (25 konceptů v Gmailu `[Google Mail]/Koncepty`)
+- **Komu:** Každému vlastníkovi / spoluvlastníkovi individuálně (24 konceptů v Gmailu `[Google Mail]/Koncepty`)
 - **Předmět:** `Výpočtový list od 1. 1. 2027 – SVJ Letohradská 367/5 (<jednotka>)`
 - **Příloha:** Individuální výpočtový list ve formátu PDF (`C:\Users\nikan\Documents\Společenství\Výpočtové listy 2027\`)
-- **Poznámka:**
-  - **Paní Jitka Zímová (byt č. 11)** nemá v evidenci e-mail – její opravený výpočtový list `VL_2027_byt_11_Zimova.pdf` je připraven k vytištění a vložení do schránky.
-  - **Ing. V. Brož a V. Brožová (byt č. 25)** – vlastní byt předsedkyně (`VL_2027_byt_25_Brozova.pdf` uložen ve složce, koncept do Gmailu nevytvářen).
+- **K vytištění do schránek (`VL_2027_K_TISKU_do_schranek.pdf`):**
+  - **Pan Jaroslav Ouředníček (byt č. 5):** nedostane se k e-mailu (koncept z Gmailu smazán) – vytisknout a vložit do schránky.
+  - **Paní Jitka Zímová (byt č. 11):** nemá v evidenci e-mail – vytisknout a vložit do schránky.
+  - **Paní Libuše Procházková (byt č. 18):** nemá vlastní e-mail – pro ni vytisknout a vložit do schránky (koncept pro Romana Procházku v Gmailu ponechán).
+  - **Ing. V. Brož a V. Brožová (byt č. 25):** vlastní byt předsedkyně (`VL_2027_byt_25_Brozova.pdf` uložen ve složce, koncept do Gmailu nevytvářen).
 
 ---
 
